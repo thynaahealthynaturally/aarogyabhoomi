@@ -715,6 +715,176 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--cream);bor
   }
 }
 
+
+
+
+/* Farm Experience and Vegetable Basket Sections */
+
+#vegetable-baskets,
+#farm-experience {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+#vegetable-baskets .plans-headline,
+#farm-experience .plans-headline {
+  text-align: center;
+  margin: 15px auto 35px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+#vegetable-baskets .plans-intro,
+#farm-experience .plans-intro {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+#vegetable-baskets .plans-intro h2,
+#farm-experience .plans-intro h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+#vegetable-baskets .plans-grid,
+#farm-experience .plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  margin: 40px auto;
+}
+
+#farm-experience .plans-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 850px;
+}
+
+#vegetable-baskets .plan-card,
+#farm-experience .plan-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 25px;
+  border: 1px solid #e4e8df;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+#vegetable-baskets .plan-card.featured,
+#farm-experience .plan-card.featured {
+  border: 2px solid #78945b;
+  background: #f8faf4;
+  transform: translateY(-5px);
+}
+
+#vegetable-baskets .plan-name,
+#farm-experience .plan-name {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #64804b;
+  margin-bottom: 12px;
+}
+
+#vegetable-baskets .plan-price {
+  font-size: 36px;
+  font-weight: 700;
+  color: #354d2b;
+  margin: 8px 0;
+}
+
+#vegetable-baskets .plan-period {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+#vegetable-baskets .plan-card h3,
+#farm-experience .plan-card h3 {
+  font-size: 21px;
+  margin: 10px 0;
+  color: #354d2b;
+}
+
+#vegetable-baskets .plan-card p,
+#farm-experience .plan-card p {
+  line-height: 1.7;
+  color: #555;
+}
+
+#vegetable-baskets .plan-card ul,
+#farm-experience .plan-card ul {
+  padding-left: 20px;
+  margin: 18px 0 25px;
+  line-height: 1.9;
+  color: #444;
+}
+
+#vegetable-baskets .plan-button,
+#farm-experience .plan-button {
+  display: block;
+  margin-top: auto;
+  padding: 14px 20px;
+  background: #526f3d;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+#vegetable-baskets .plan-button:hover,
+#farm-experience .plan-button:hover {
+  background: #354d2b;
+}
+
+#vegetable-baskets .highlight,
+#farm-experience .highlight {
+  background: #f1f5e9;
+  padding: 14px;
+  border-radius: 8px;
+  color: #405735;
+}
+
+#vegetable-baskets .plans-intro:last-child {
+  margin-top: 35px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  #vegetable-baskets,
+  #farm-experience {
+    padding: 50px 16px;
+  }
+
+  #vegetable-baskets .plans-grid,
+  #farm-experience .plans-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    gap: 20px;
+  }
+
+  #vegetable-baskets .plan-card.featured,
+  #farm-experience .plan-card.featured {
+    transform: none;
+  }
+
+  #vegetable-baskets .plans-headline,
+  #farm-experience .plans-headline {
+    font-size: 29px;
+  }
+}
+
+
+
+
 /* ============ SECTION 21: FAQ ============ */
 #faq{padding:80px 80px;background:var(--cream);}
 .faq-headline{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;margin-bottom:40px;max-width:700px;}
@@ -1517,6 +1687,216 @@ footer{background:#0f0e06;padding:60px 80px 30px;}
 
 
 
+<section id="vegetable-baskets">
+  <div class="section-label" style="justify-content:center;">
+    Farm to Home
+  </div>
+
+  <h2 class="plans-headline">
+    Fresh from Our Farm to Your Family
+  </h2>
+
+  <div class="plans-intro">
+    <h2>Good Food Begins with Healthy Soil.</h2>
+
+    <p>
+      Not ready to become a co-farmer? You can still bring the goodness
+      of Aarogya Bhoomi to your family's kitchen.
+    </p>
+
+    <p>
+      Our farm-fresh vegetable baskets bring you an assortment of
+      naturally grown, seasonal vegetables, harvested from our farm
+      beds and delivered directly to your doorstep.
+    </p>
+
+    <p class="highlight">
+      Every basket is a reflection of what nature offers in that season.
+      We harvest according to crop readiness rather than forcing a
+      fixed assortment.
+    </p>
+
+    <p>
+      Choose a basket according to your family's needs. Whether you are
+      an individual, a couple or a larger family, there is a basket
+      to get you started on better food.
+    </p>
+  </div>
+
+  <div class="plans-grid">
+
+    <!-- Small Basket -->
+    <div class="plan-card">
+      <div class="plan-name">Prarambh Small</div>
+      <div class="plan-price">₹1,000</div>
+      <div class="plan-period">One-time purchase</div>
+
+      <h3>3–5 kg Vegetable Basket</h3>
+      <p>Ideal for 1–2 people</p>
+
+      <ul>
+        <li>Assorted seasonal vegetables</li>
+        <li>Fresh leafy greens and seasonal produce</li>
+        <li>Harvested from Aarogya Bhoomi farm</li>
+        <li>Direct farm-to-home delivery</li>
+      </ul>
+
+      <a href="https://rzp.io/rzp/6QwFORgC"
+         class="plan-button">
+        Order Small Basket
+      </a>
+    </div>
+
+    <!-- Medium Basket -->
+    <div class="plan-card featured">
+      <div class="plan-name">Prarambh Medium</div>
+      <div class="plan-price">₹1,500</div>
+      <div class="plan-period">One-time purchase</div>
+
+      <h3>6–8 kg Vegetable Basket</h3>
+      <p>Ideal for 3–4 people</p>
+
+      <ul>
+        <li>Assorted seasonal vegetables</li>
+        <li>Fresh leafy greens and seasonal produce</li>
+        <li>Harvested from Aarogya Bhoomi farm</li>
+        <li>Direct farm-to-home delivery</li>
+      </ul>
+
+      <a href="https://rzp.io/rzp/uWxNbZ3"
+         class="plan-button">
+        Order Medium Basket
+      </a>
+    </div>
+
+    <!-- Large Basket -->
+    <div class="plan-card">
+      <div class="plan-name">Prarambh Large</div>
+      <div class="plan-price">₹2,000</div>
+      <div class="plan-period">One-time purchase</div>
+
+      <h3>10–12 kg Vegetable Basket</h3>
+      <p>Ideal for 4–6 people</p>
+
+      <ul>
+        <li>Generous assortment of seasonal vegetables</li>
+        <li>Fresh leafy greens and seasonal produce</li>
+        <li>Harvested from Aarogya Bhoomi farm</li>
+        <li>Direct farm-to-home delivery</li>
+      </ul>
+
+      <a href="https://rzp.io/rzp/joNlmnI"
+         class="plan-button">
+        Order Large Basket
+      </a>
+    </div>
+
+  </div>
+
+  <div class="plans-intro">
+    <p class="highlight">
+      <strong>A note on availability:</strong>
+      All vegetables are subject to seasonal availability and
+      harvest readiness. The listed vegetables are indicative;
+      the actual assortment may vary with each harvest.
+    </p>
+
+    <p>
+      Delivery is available across Delhi NCR, subject to
+      distance and serviceability. Please check the delivery
+      conditions on the respective payment page.
+    </p>
+
+    <p>
+      No subscription. No recurring commitment.
+      Just fresh, naturally grown goodness from our farm!
+    </p>
+  </div>
+</section>
+
+
+
+
+
+<section id="farm-experience">
+  <div class="section-label" style="justify-content:center;">
+    Visit Aarogya Bhoomi
+  </div>
+
+  <h2 class="plans-headline">
+    Step Away from the City. Reconnect with Nature.
+  </h2>
+
+  <div class="plans-intro">
+    <h2>Experience the Farm Beyond Farming</h2>
+
+    <p>
+      Whether you want to spend quality time with your family
+      or take your workday closer to nature, Aarogya Bhoomi
+      offers experiences that help you slow down and reconnect.
+    </p>
+  </div>
+
+  <div class="plans-grid">
+
+    <!-- Ankur -->
+    <div class="plan-card">
+      <div class="plan-name">Ankur</div>
+      <h3>A Day with Nature</h3>
+
+      <p>
+        A four-hour guided farm experience for two people.
+        Explore the farm, discover natural farming and enjoy
+        a wholesome Saatvik meal prepared with farm-fresh
+        seasonal produce.
+      </p>
+
+      <ul>
+        <li>Four-hour farm experience</li>
+        <li>For two people</li>
+        <li>Explore the farm and natural farming</li>
+        <li>Wholesome Saatvik lunch</li>
+      </ul>
+
+      <a href="https://rzp.io/rzp/BU00rnW8"
+         class="plan-button">
+        Book Ankur Experience
+      </a>
+    </div>
+
+    <!-- Prakriti -->
+    <div class="plan-card featured">
+      <div class="plan-name">Prakriti</div>
+      <h3>Work from Farm</h3>
+
+      <p>
+        Trade your usual workspace for a day surrounded by
+        greenery, fresh air and the calm of nature.
+        Bring your laptop, get your work done and enjoy
+        a refreshing break from the city.
+      </p>
+
+      <ul>
+        <li>10 AM – 6 PM</li>
+        <li>Dedicated seating to work</li>
+        <li>Internet connectivity</li>
+        <li>Wholesome Saatvik lunch</li>
+        <li>A peaceful natural farm environment</li>
+      </ul>
+
+      <p class="highlight">
+        ₹3,000 per day per member
+      </p>
+
+      <a href="https://rzp.io/rzp/wy5uUxM"
+         class="plan-button">
+        Book Prakriti Experience
+      </a>
+    </div>
+
+  </div>
+</section>
+
 
 
 <!-- ===== SECTION: FARM PRODUCTS ===== -->
@@ -1833,10 +2213,10 @@ footer{background:#0f0e06;padding:60px 80px 30px;}
   <h2 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:900;margin-bottom:6px;">The Soil Keepers</h2>
   <p style="font-size:1rem;color:#5a3e28;font-style:italic;">From living soil to healthy food - naturally.</p>
   <div class="team-grid">
-    <div class="team-card"><img src="team1.jpg" alt="Meet the Visionaries"></div>
+    <!-- <div class="team-card"><img src="team1.jpg" alt="Meet the Visionaries"></div> -->
     <div class="team-card"><img src="team2.jpg" alt="Sanchit Aggarwal"></div>
-    <div class="team-card"><img src="team3.jpg" alt="Arunima Sharma"></div>
-    <div class="team-card"><img src="team4.jpg" alt="Tripti Tayal"></div>
+    <!-- <div class="team-card"><img src="team3.jpg" alt="Arunima Sharma"></div> -->
+    <!-- <div class="team-card"><img src="team4.jpg" alt="Tripti Tayal"></div> -->
   </div>
 </section>
 
